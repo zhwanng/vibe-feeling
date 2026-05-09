@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Feeling</title>
+  <meta name="description" content="黑白线条风的小孩打篮球互动网页，点击即可投篮。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="scene" id="scene" aria-label="小孩打篮球互动场景">
+    <section class="court">
+      <div class="headline">
+        <p class="eyebrow">Black & White Line Art</p>
+        <h1>点击让小孩投一下篮球</h1>
+        <p class="subcopy">极简黑白风格，线条感角色，鼠标点击或轻触屏幕即可触发投篮动作。</p>
+      </div>
+
+      <div class="basketball-hoop" aria-hidden="true">
+        <div class="hoop-post"></div>
+        <div class="hoop-backboard"></div>
+        <div class="hoop-rim"></div>
+        <div class="hoop-net"></div>
+      </div>
+
+      <div class="player-wrap">
+        <div class="player" id="player" aria-hidden="true">
+          <div class="head"></div>
+          <div class="body"></div>
+          <div class="arm arm-back"></div>
+          <div class="arm arm-front"></div>
+          <div class="leg leg-back"></div>
+          <div class="leg leg-front"></div>
+        </div>
+        <div class="ball" id="ball" aria-hidden="true"></div>
+      </div>
+
+      <button class="tap-zone" id="tapZone" type="button" aria-label="点击投篮"></button>
+      <p class="hint">点击任意位置开始投篮</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
